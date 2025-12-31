@@ -97,7 +97,8 @@ def render_visible_world(screen, camera_x, camera_y):
             )
 
 pygame.init()
-SCREEN = pygame.display.set_mode((900, 600))
+def_screen_size = [900,600]
+SCREEN = pygame.display.set_mode(def_screen_size, pygame.RESIZABLE)
 pygame.display.set_caption("RPG Survival Engine")
 clock = pygame.time.Clock()
 
